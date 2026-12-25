@@ -199,6 +199,15 @@
             <div class="hub-grid">
                 <div class="hub-card">
                     <div>
+                        <div class="hub-icon"><i class="fas fa-tree"></i></div>
+                        <h3>יום יער בחורשת גדעון</h3>
+                        <span class="hub-dates-tag">26.12 (שבת, 10:30–14:00) • חורשת גדעון, גלבוע</span>
+                        <p>שבת ספונטנית ביער: פיתות חמות על הטאבון ב־10:30, סדנת יצירה מהטבע ב־11:30, זמן חופשי ומשחקים, וארוחת צהריים סביב המדורה ב־13:30. ההשתתפות והסדנה ללא עלות, אין צורך בהרשמה. ארוחת בוקר 30 ₪, ארוחת צהריים 35 ₪ — אפשר גם להגיע עם אוכל מהבית.</p>
+                    </div>
+                    <a href="https://wa.me/972559914540" class="hub-btn hub-btn-highlight">לפרטים בוואטסאפ <i class="fas fa-chevron-left"></i></a>
+                </div>
+               <div class="hub-card">
+                    <div>
                         <div class="hub-icon"><i class="fas fa-fire"></i></div>
                         <h3>זמן יער למבוגרים</h3>
                         <span class="hub-dates-tag">4.12 (שישי) • יער רמת מנשה</span>
@@ -437,6 +446,18 @@
                             'מלאכות, פיתות על הטאבון, קבלת שבת והדלקת נרות חנוכה, וסיום קמפינג משפחות ב-14:00.',
                             'hanukkah.html#shabbat',
                             ['day-dec-10', 'day-dec-11']
+                        );
+                    });
+                }
+                else if (day === 26) {
+                    dayCell.classList.add('available');
+                    dayCell.innerHTML += '<div class="event-dot"></div>';
+                    dayCell.addEventListener('click', function() {
+                        showEventInfo(
+                            '26.12 (שבת, 10:30–14:00) — יום יער בחורשת גדעון',
+                            'פיתות על הטאבון, סדנת יצירה מהטבע, זמן חופשי וארוחת צהריים סביב המדורה. ההשתתפות ללא עלות, אין צורך בהרשמה.',
+                            'https://wa.me/972559914540',
+                            ['day-dec-26']
                         );
                     });
                 }
